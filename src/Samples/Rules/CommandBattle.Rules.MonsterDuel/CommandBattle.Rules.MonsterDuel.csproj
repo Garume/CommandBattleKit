@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Libraries\CommandBattle.Kernel\CommandBattle.Kernel.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <Title>CommandBattleKit Sample Rules - Monster Duel</Title>
+    <Description>Experimental sample rules demonstrating active/reserve actors, switching, and simultaneous commands. Not a complete or stable production ruleset.</Description>
+    <PackageTags>command-battle;sample;sample-rules;monster-duel;experimental</PackageTags>
+  </PropertyGroup>
+
+</Project>

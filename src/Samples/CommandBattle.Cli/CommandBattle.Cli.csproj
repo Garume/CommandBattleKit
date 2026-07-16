@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Libraries\CommandBattle.Kernel\CommandBattle.Kernel.csproj" />
+    <ProjectReference Include="..\..\Libraries\CommandBattle.Online\CommandBattle.Online.csproj" />
+    <ProjectReference Include="..\CommandBattle.Scenarios\CommandBattle.Scenarios.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+</Project>

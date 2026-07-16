@@ -1,0 +1,96 @@
+{
+  "name": "monster-json-demo",
+  "title": "Monster Duel JSON Demo",
+  "ruleset": "monster",
+  "battleId": "monster-json-demo",
+  "actors": [
+    {
+      "actorId": "fox",
+      "name": "Foxling",
+      "side": "Heroes",
+      "maxHp": 32,
+      "maxMp": 6,
+      "attack": 10,
+      "defense": 4,
+      "speed": 12,
+      "position": {
+        "zone": "Active",
+        "row": 0,
+        "slot": 0
+      },
+      "isActive": true,
+      "skills": [
+        {
+          "skillId": "spark",
+          "name": "Spark",
+          "kind": "Damage",
+          "targetSide": "Enemy",
+          "mpCost": 2,
+          "power": 7,
+          "description": "An elemental strike."
+        }
+      ]
+    },
+    {
+      "actorId": "turtle",
+      "name": "Turtle Cub",
+      "side": "Heroes",
+      "maxHp": 42,
+      "maxMp": 4,
+      "attack": 8,
+      "defense": 8,
+      "speed": 4,
+      "position": {
+        "zone": "Reserve",
+        "row": 0,
+        "slot": 1
+      },
+      "isActive": false,
+      "skills": []
+    },
+    {
+      "actorId": "imp",
+      "name": "Imp",
+      "side": "Enemies",
+      "maxHp": 30,
+      "maxMp": 4,
+      "attack": 9,
+      "defense": 3,
+      "speed": 10,
+      "position": {
+        "zone": "Active",
+        "row": 0,
+        "slot": 0
+      },
+      "isActive": true,
+      "skills": [
+        {
+          "skillId": "bite",
+          "name": "Bite",
+          "kind": "Damage",
+          "targetSide": "Enemy",
+          "mpCost": 1,
+          "power": 5,
+          "description": "A quick bite."
+        }
+      ]
+    },
+    {
+      "actorId": "moth",
+      "name": "Moth",
+      "side": "Enemies",
+      "maxHp": 24,
+      "maxMp": 5,
+      "attack": 7,
+      "defense": 2,
+      "speed": 14,
+      "position": {
+        "zone": "Reserve",
+        "row": 0,
+        "slot": 1
+      },
+      "isActive": false,
+      "skills": []
+    }
+  ]
+}

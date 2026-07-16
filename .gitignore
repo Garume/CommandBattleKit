@@ -1,0 +1,53 @@
+# Build output
+bin/
+obj/
+artifacts/
+TestResults/
+coverage/
+publish/
+*.binlog
+*.nupkg
+*.snupkg
+*.trx
+*.coverage
+*.coveragexml
+
+# Local runtime data
+.local/
+.tmp/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local references and third-party captures (never part of the public repository)
+references/
+
+# Internal planning and agent instructions (not part of the public repository)
+/AGENTS.md
+/docs/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# IDE/editor state
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider/ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log

@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\CommandBattle.Kernel\CommandBattle.Kernel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MessagePack" Version="3.1.7" />
+    <PackageReference Include="MessagePack.Annotations" Version="3.1.7" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>true</IsPackable>
+    <Title>CommandBattleKit Online</Title>
+    <Description>Experimental transport-independent online application primitives for CommandBattleKit. Not production-ready authentication or hosting.</Description>
+    <PackageTags>command-battle;online;reconnect;replay;experimental;pure-csharp</PackageTags>
+  </PropertyGroup>
+
+</Project>

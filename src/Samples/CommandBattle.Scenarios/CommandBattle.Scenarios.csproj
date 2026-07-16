@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Libraries\CommandBattle.Kernel\CommandBattle.Kernel.csproj" />
+    <ProjectReference Include="..\Rules\CommandBattle.Rules.ClassicRpg\CommandBattle.Rules.ClassicRpg.csproj" />
+    <ProjectReference Include="..\Rules\CommandBattle.Rules.MonsterDuel\CommandBattle.Rules.MonsterDuel.csproj" />
+    <ProjectReference Include="..\Rules\CommandBattle.Rules.RowBattle\CommandBattle.Rules.RowBattle.csproj" />
+    <ProjectReference Include="..\..\Libraries\CommandBattle.Online\CommandBattle.Online.csproj" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <Title>CommandBattleKit Sample Scenarios</Title>
+    <Description>Experimental scenario catalog and JSON loader for the CommandBattleKit sample rules. Not a stable production API.</Description>
+    <PackageTags>command-battle;sample;scenarios;json;experimental</PackageTags>
+  </PropertyGroup>
+
+</Project>

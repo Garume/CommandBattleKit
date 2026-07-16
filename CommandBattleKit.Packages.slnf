@@ -1,0 +1,9 @@
+{
+  "solution": {
+    "path": "CommandBattleKit.sln",
+    "projects": [
+      "src\\Libraries\\CommandBattle.Kernel\\CommandBattle.Kernel.csproj",
+      "src\\Libraries\\CommandBattle.Online\\CommandBattle.Online.csproj"
+    ]
+  }
+}

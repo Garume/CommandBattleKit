@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Libraries\CommandBattle.Kernel\CommandBattle.Kernel.csproj" />
+    <ProjectReference Include="..\..\..\Libraries\CommandBattle.Online\CommandBattle.Online.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MagicOnion.Abstractions" Version="7.10.2" />
+    <PackageReference Include="MessagePack.Annotations" Version="3.1.7" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+    <Title>CommandBattleKit Optional MagicOnion Transport</Title>
+    <Description>Experimental source-only MagicOnion transport contracts. The Kernel does not depend on this adapter.</Description>
+  </PropertyGroup>
+
+</Project>

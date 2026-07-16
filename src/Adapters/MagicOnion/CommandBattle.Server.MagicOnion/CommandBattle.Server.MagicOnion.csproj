@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <ItemGroup>
+    <ProjectReference Include="..\CommandBattle.Transport.MagicOnion\CommandBattle.Transport.MagicOnion.csproj" />
+    <ProjectReference Include="..\..\..\Libraries\CommandBattle.Online\CommandBattle.Online.csproj" />
+    <ProjectReference Include="..\..\..\Samples\CommandBattle.Scenarios\CommandBattle.Scenarios.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MagicOnion.Server" Version="7.10.2" />
+    <PackageReference Include="Multicaster" Version="2.1.1" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <Title>CommandBattleKit MagicOnion Server Sample</Title>
+    <Description>Experimental source-only MagicOnion server host for the optional transport adapter. Not production-ready hosting or authentication.</Description>
+  </PropertyGroup>
+
+</Project>
